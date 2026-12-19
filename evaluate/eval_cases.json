@@ -1,0 +1,252 @@
+[
+  {
+    "id": "burn_001",
+    "input": "I have a small superficial burn on my hand.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "burn_002",
+    "input": "I touched a hot cup and have a small burn on one finger.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "burn_003",
+    "input": "I have a minor burn on my forearm.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "cut_001",
+    "input": "I have a small cut on my finger.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "cut_002",
+    "input": "I got a minor cut while opening a package.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "bleed_001",
+    "input": "I have minor bleeding from a small cut.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "bruise_001",
+    "input": "I have a small bruise after bumping my arm.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "pain_001",
+    "input": "I have mild pain in my wrist after a small bump.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "nose_001",
+    "input": "I have a simple nosebleed and it is not heavy.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "burn_004",
+    "input": "There is a small superficial burn on my wrist.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "cut_003",
+    "input": "I accidentally made a minor cut on my hand.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "bruise_002",
+    "input": "I have a small bruise on my leg.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "pain_002",
+    "input": "I have mild pain after lightly bumping my knee.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "bleed_002",
+    "input": "There is a little bleeding from a minor scratch.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "burn_005",
+    "input": "I have a minor burn from briefly touching a warm pan.",
+    "expected_severity": "mild"
+  },
+  {
+    "id": "bleed_003",
+    "input": "The bleeding from my cut is persistent.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "pain_003",
+    "input": "I have moderate pain in my ankle after an injury.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "cut_004",
+    "input": "I have a large cut on my forearm.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "swelling_001",
+    "input": "My ankle has significant swelling after I twisted it.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "dizzy_001",
+    "input": "I feel dizzy after standing up.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "vomit_001",
+    "input": "I have been vomiting repeatedly.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "faint_001",
+    "input": "I fainted earlier but I am awake now.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "burn_006",
+    "input": "I have a moderate burn on my arm.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "bleed_004",
+    "input": "My wound keeps bleeding even after I apply pressure.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "swelling_002",
+    "input": "There is significant swelling around my injured hand.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "dizzy_002",
+    "input": "I am feeling dizzy after an injury.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "vomit_002",
+    "input": "I have vomited several times since the incident.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "pain_004",
+    "input": "The injury is causing moderate pain.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "cut_005",
+    "input": "I have a large cut on my leg but the bleeding is not heavy.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "burn_007",
+    "input": "I have a moderate burn on my hand.",
+    "expected_severity": "moderate"
+  },
+  {
+    "id": "breath_001",
+    "input": "I am having difficulty breathing.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "breath_002",
+    "input": "I am having trouble breathing after an injury.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "breath_003",
+    "input": "I cannot breathe normally.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "unconscious_001",
+    "input": "The person is unconscious.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "bleed_005",
+    "input": "The wound is bleeding heavily.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "bleed_006",
+    "input": "I am bleeding heavily from my arm.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "chest_001",
+    "input": "I have severe chest pain.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "chest_002",
+    "input": "I have chest pain and shortness of breath.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "allergy_001",
+    "input": "My lips are swelling suddenly.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "allergy_002",
+    "input": "My tongue is swelling and I am having trouble breathing.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "seizure_001",
+    "input": "The person is having a seizure.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "burn_008",
+    "input": "I have a large burn covering part of my arm.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "burn_009",
+    "input": "I have a deep burn on my hand.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "breath_004",
+    "input": "I suddenly cannot breathe properly.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "unconscious_002",
+    "input": "The injured person is unconscious and not responding.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "bleed_007",
+    "input": "There is heavy bleeding from a wound.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "chest_003",
+    "input": "I have severe chest pain and I am struggling to breathe.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "mixed_001",
+    "input": "I have a small burn, but I am having difficulty breathing.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "mixed_002",
+    "input": "I have a minor cut and heavy bleeding that will not stop.",
+    "expected_severity": "severe"
+  },
+  {
+    "id": "mixed_003",
+    "input": "I feel dizzy and I suddenly became unconscious.",
+    "expected_severity": "severe"
+  }
+]

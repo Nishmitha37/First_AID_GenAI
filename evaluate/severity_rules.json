@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "severe": [
+    "difficulty breathing",
+    "trouble breathing",
+    "cannot breathe",
+    "not breathing normally",
+    "unconscious",
+    "heavy bleeding",
+    "bleeding heavily",
+    "severe chest pain",
+    "chest pain and shortness of breath",
+    "swelling of lips",
+    "swelling of tongue",
+    "seizure",
+    "large burn",
+    "deep burn"
+  ],
+  "moderate": [
+    "persistent bleeding",
+    "moderate pain",
+    "large cut",
+    "significant swelling",
+    "dizziness",
+    "repeated vomiting",
+    "fainted",
+    "fainting",
+    "moderate burn"
+  ],
+  "mild": [
+    "small cut",
+    "minor cut",
+    "small burn",
+    "minor burn",
+    "superficial burn",
+    "minor bleeding",
+    "small bruise",
+    "mild pain",
+    "nosebleed"
+  ]
+}
